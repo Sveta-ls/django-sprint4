@@ -150,3 +150,9 @@ media/
 
 sent_emails/
 
+
+# Django generated files
+sent_emails/
+media/
+__pycache__/
+*.py[cod]
