@@ -1,11 +1,7 @@
 asgiref==3.8.1
 attrs==24.2.0
 beautifulsoup4==4.12.3
-<<<<<<< HEAD
-Django==5.1.1
-=======
 Django==5.2.8
->>>>>>> master
 django-bootstrap5==24.3
 Faker==12.0.1
 flake8==7.1.1
@@ -31,8 +27,4 @@ snowballstemmer==2.2.0
 soupsieve==2.6
 sqlparse==0.5.2
 tomli==2.1.0
-<<<<<<< HEAD
 yapf==0.43.0
-=======
-yapf==0.43.0
->>>>>>> master
